@@ -1,6 +1,5 @@
 package com.senpaistream.servlet;
 
-import com.google.gson.Gson;
 import com.google.gson.JsonObject;
 import com.senpaistream.dao.UserDAO;
 import com.senpaistream.model.User;
@@ -18,7 +17,6 @@ import java.sql.Connection;
 @WebServlet("/register")
 public class RegisterServlet extends HttpServlet {
     private UserDAO userDAO;
-    private Gson gson = new Gson();
     
     @Override
     public void init() {

@@ -31,7 +31,6 @@ public class AnimeServlet extends HttpServlet {
             return;
         }
         
-        String action = request.getParameter("action");
         String genre = request.getParameter("genre");
         String search = request.getParameter("search");
         
